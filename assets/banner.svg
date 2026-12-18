@@ -44,7 +44,7 @@
   <circle cx="1070" cy="160" r="82" fill="#061826" opacity="0.72"/>
   <circle cx="1070" cy="160" r="82" fill="none" stroke="#22D3C5" opacity="0.35"/>
 
-  <text x="1070" y="152" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700">742</text>
+  <text x="1070" y="152" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700">745</text>
   <text x="1070" y="182" text-anchor="middle" fill="#9BE7E1" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2.2">LECTURES INDEXED</text>
 
   <rect x="72" y="70" width="48" height="4" rx="2" fill="url(#accent)"/>
