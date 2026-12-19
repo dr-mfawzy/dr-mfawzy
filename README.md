@@ -7,7 +7,7 @@
 <p><b>Radiologist · Medical Educator · Builder of the EBR Lecture Library</b></p>
 
 <a href="https://github.com/dr-mfawzy">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=0FA3A3&center=true&vCenter=true&width=650&lines=Radiologist;Medical+educator;Building+open+radiology+education+tools;Making+745+lectures+easier+to+find" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=0FA3A3&center=true&vCenter=true&width=650&lines=Radiologist;Medical+educator;Building+open+radiology+education+tools;Making+746+lectures+easier+to+find" alt="Typing SVG" />
 </a>
 
 <p>
@@ -31,7 +31,7 @@
 
 I’m a radiologist based in Egypt, focused on making radiology education easier to navigate.
 
-I created the **[EBR Lecture Library](https://dr-mfawzy.github.io/radiology-lecture-library/)** — a public, searchable index of **745 radiology lectures and videos** for the Egyptian Board of Radiology 3rd Crash Course 2025–2026. It brings scattered Telegram, YouTube, MEGA, Google Drive, and Radiopaedia links into one clean, responsive site.
+I created the **[EBR Lecture Library](https://dr-mfawzy.github.io/radiology-lecture-library/)** — a public, searchable index of **746 radiology lectures and videos** for the Egyptian Board of Radiology 3rd Crash Course 2025–2026. It brings scattered Telegram, YouTube, MEGA, Google Drive, and Radiopaedia links into one clean, responsive site.
 
 - **Specialty:** Radiology
 - **Focus:** Medical education and accessible learning resources
@@ -46,9 +46,9 @@ A static, responsive lecture library with light and dark themes, search, filters
 
 | What it includes | Numbers |
 | --- | --- |
-| Lectures and videos indexed | **745** |
-| Catalog records | **142** |
-| Direct resource links | **261** |
+| Lectures and videos indexed | **746** |
+| Catalog records | **143** |
+| Direct resource links | **262** |
 | Radiolory YouTube videos | **164** |
 | Benha playlist videos | **439** across 20 playlists |
 | Sources supported | Telegram, YouTube, MEGA, Google Drive, Radiopaedia |
